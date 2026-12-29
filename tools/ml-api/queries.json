@@ -1,0 +1,106 @@
+[
+  {
+    "id": "R01",
+    "sub_id": "R01-A",
+    "repuesto": "Kit filtros Mazda Axela/3, CX-5, Atenza/6 Skyactiv 2.0",
+    "query": "kit filtros mazda cx5 2.0 skyactiv",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "solo aire", "solo aceite", "solo polen", "tapa"],
+    "precio_min_clp": 18000
+  },
+  {
+    "id": "R01",
+    "sub_id": "R01-B",
+    "repuesto": "Kit filtros Kia Sportage SL/QL 2.0",
+    "query": "kit filtros kia sportage 2.0",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "solo aire", "solo aceite", "tapa"],
+    "precio_min_clp": 18000
+  },
+  {
+    "id": "R02",
+    "sub_id": "R02-A",
+    "repuesto": "Pastillas freno delanteras Mazda CX-5 KE / Axela 3 BM",
+    "query": "pastillas freno delanteras mazda cx5",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "seguro", "disco", "caliper", "trasera", "traseras"],
+    "precio_min_clp": 15000
+  },
+  {
+    "id": "R02",
+    "sub_id": "R02-B",
+    "repuesto": "Pastillas freno delanteras Kia Sportage SL/QL",
+    "query": "pastillas freno delanteras kia sportage",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "seguro", "disco", "caliper", "trasera", "traseras"],
+    "precio_min_clp": 15000
+  },
+  {
+    "id": "R03",
+    "sub_id": "R03-A",
+    "repuesto": "Bieletas barra estabilizadora (par) Mazda Axela/3 BK/BL",
+    "query": "bieletas barra estabilizadora mazda 3 par",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "buje", "bujes", "goma", "tuerca", "unidad"],
+    "precio_min_clp": 12000
+  },
+  {
+    "id": "R03",
+    "sub_id": "R03-B",
+    "repuesto": "Bieletas barra estabilizadora (par) Kia Sportage SL",
+    "query": "bieletas barra estabilizadora kia sportage par",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "buje", "bujes", "goma", "unidad"],
+    "precio_min_clp": 12000
+  },
+  {
+    "id": "R04",
+    "sub_id": "R04-A",
+    "repuesto": "Bobina encendido Mazda Skyactiv-G (Demio/2, Axela/3, CX-5, Atenza/6)",
+    "query": "bobina encendido mazda skyactiv",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "conector", "enchufe", "cable", "capuchon"],
+    "precio_min_clp": 15000
+  },
+  {
+    "id": "R04",
+    "sub_id": "R04-B",
+    "repuesto": "Bobina encendido Kia Sportage 2.0 G4KD/G4NA",
+    "query": "bobina encendido kia sportage 2.0",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "conector", "enchufe", "cable", "capuchon"],
+    "precio_min_clp": 14000
+  },
+  {
+    "id": "R05",
+    "sub_id": "R05-A",
+    "repuesto": "Juego 4 bujías Iridio Mazda Skyactiv-G (2/3/6/CX-5)",
+    "query": "4 bujias iridio mazda skyactiv",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "unidad", "1 bujia", "llave", "dado", "bobina"],
+    "precio_min_clp": 24000
+  },
+  {
+    "id": "R06",
+    "sub_id": "R06-A",
+    "repuesto": "Maza rueda delantera Mazda Axela/3 BK/BL 5 pernos",
+    "query": "maza rueda delantera mazda 3",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "tuerca", "tapa", "sensor abs", "trasera"],
+    "precio_min_clp": 22000
+  },
+  {
+    "id": "R06",
+    "sub_id": "R06-B",
+    "repuesto": "Maza rueda delantera Kia Sportage KM/SL",
+    "query": "maza rueda delantera kia sportage",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "tuerca", "tapa", "trasera"],
+    "precio_min_clp": 22000
+  },
+  {
+    "id": "R07",
+    "sub_id": "R07-A",
+    "repuesto": "Bandeja suspensión Mazda Axela/3 BK/BL / Demio DE",
+    "query": "bandeja suspension mazda 3",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "buje", "rotula"],
+    "precio_min_clp": 20000
+  },
+  {
+    "id": "R07",
+    "sub_id": "R07-B",
+    "repuesto": "Cazoleta amortiguador delantera Mazda Axela/3 BK/BL / Demio DE",
+    "query": "cazoleta amortiguador mazda 3",
+    "excluir": ["usado", "desarme", "clip", "pasador", "perno", "funda", "tuerca", "goma"],
+    "precio_min_clp": 12000
+  }
+]

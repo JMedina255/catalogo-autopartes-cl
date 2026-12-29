@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-12-29 15:53 UTC",
+  "mode": "mock",
+  "assumptions": {
+    "commission_rate": 0.16,
+    "target_margin_rate": 0.22,
+    "fixed_fee_under_19990_clp": 1000,
+    "free_shipping_over_19990_clp": 3500
+  },
+  "items": [
+    {
+      "id": "R01",
+      "sub_id": "R01-A",
+      "repuesto": "Kit filtros Mazda Axela/3, CX-5, Atenza/6 Skyactiv 2.0",
+      "query": "kit filtros mazda cx5 2.0 skyactiv",
+      "muestras": 5,
+      "min_clp": 29990,
+      "mediana_clp": 34990,
+      "max_clp": 41990,
+      "costo_max_compra_iva_clp": 18194,
+      "top_3_links": [
+        {
+          "title": "Kit filtros Mazda Axela/3, CX-5, Atenza/6 Skyactiv 2.0 Alternativo Calidad OEM #3",
+          "price_clp": 34990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-a-3"
+        },
+        {
+          "title": "Kit filtros Mazda Axela/3, CX-5, Atenza/6 Skyactiv 2.0 Alternativo Calidad OEM #2",
+          "price_clp": 32990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-a-2"
+        },
+        {
+          "title": "Kit filtros Mazda Axela/3, CX-5, Atenza/6 Skyactiv 2.0 Alternativo Calidad OEM #4",
+          "price_clp": 37500,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-a-4"
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "sub_id": "R01-B",
+      "repuesto": "Kit filtros Kia Sportage SL/QL 2.0",
+      "query": "kit filtros kia sportage 2.0",
+      "muestras": 5,
+      "min_clp": 27990,
+      "mediana_clp": 33990,
+      "max_clp": 39990,
+      "costo_max_compra_iva_clp": 17574,
+      "top_3_links": [
+        {
+          "title": "Kit filtros Kia Sportage SL/QL 2.0 Alternativo Calidad OEM #3",
+          "price_clp": 33990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-b-3"
+        },
+        {
+          "title": "Kit filtros Kia Sportage SL/QL 2.0 Alternativo Calidad OEM #2",
+          "price_clp": 31500,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-b-2"
+        },
+        {
+          "title": "Kit filtros Kia Sportage SL/QL 2.0 Alternativo Calidad OEM #4",
+          "price_clp": 36990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r01-b-4"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "sub_id": "R02-A",
+      "repuesto": "Pastillas freno delanteras Mazda CX-5 KE / Axela 3 BM",
+      "query": "pastillas freno delanteras mazda cx5",
+      "muestras": 5,
+      "min_clp": 24990,
+      "mediana_clp": 31990,
+      "max_clp": 42990,
+      "costo_max_compra_iva_clp": 16334,
+      "top_3_links": [
+        {
+          "title": "Pastillas freno delanteras Mazda CX-5 KE / Axela 3 BM Alternativo Calidad OEM #3",
+          "price_clp": 31990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-a-3"
+        },
+        {
+          "title": "Pastillas freno delanteras Mazda CX-5 KE / Axela 3 BM Alternativo Calidad OEM #2",
+          "price_clp": 28990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-a-2"
+        },
+        {
+          "title": "Pastillas freno delanteras Mazda CX-5 KE / Axela 3 BM Alternativo Calidad OEM #4",
+          "price_clp": 35990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-a-4"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "sub_id": "R02-B",
+      "repuesto": "Pastillas freno delanteras Kia Sportage SL/QL",
+      "query": "pastillas freno delanteras kia sportage",
+      "muestras": 5,
+      "min_clp": 21990,
+      "mediana_clp": 27990,
+      "max_clp": 36500,
+      "costo_max_compra_iva_clp": 13854,
+      "top_3_links": [
+        {
+          "title": "Pastillas freno delanteras Kia Sportage SL/QL Alternativo Calidad OEM #3",
+          "price_clp": 27990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-b-3"
+        },
+        {
+          "title": "Pastillas freno delanteras Kia Sportage SL/QL Alternativo Calidad OEM #2",
+          "price_clp": 25990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-b-2"
+        },
+        {
+          "title": "Pastillas freno delanteras Kia Sportage SL/QL Alternativo Calidad OEM #4",
+          "price_clp": 31990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r02-b-4"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "sub_id": "R03-A",
+      "repuesto": "Bieletas barra estabilizadora (par) Mazda Axela/3 BK/BL",
+      "query": "bieletas barra estabilizadora mazda 3 par",
+      "muestras": 5,
+      "min_clp": 17990,
+      "mediana_clp": 22990,
+      "max_clp": 28990,
+      "costo_max_compra_iva_clp": 10754,
+      "top_3_links": [
+        {
+          "title": "Bieletas barra estabilizadora (par) Mazda Axela/3 BK/BL Alternativo Calidad OEM #3",
+          "price_clp": 22990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-a-3"
+        },
+        {
+          "title": "Bieletas barra estabilizadora (par) Mazda Axela/3 BK/BL Alternativo Calidad OEM #4",
+          "price_clp": 24990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-a-4"
+        },
+        {
+          "title": "Bieletas barra estabilizadora (par) Mazda Axela/3 BK/BL Alternativo Calidad OEM #2",
+          "price_clp": 19990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-a-2"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "sub_id": "R03-B",
+      "repuesto": "Bieletas barra estabilizadora (par) Kia Sportage SL",
+      "query": "bieletas barra estabilizadora kia sportage par",
+      "muestras": 5,
+      "min_clp": 16990,
+      "mediana_clp": 21990,
+      "max_clp": 27990,
+      "costo_max_compra_iva_clp": 10134,
+      "top_3_links": [
+        {
+          "title": "Bieletas barra estabilizadora (par) Kia Sportage SL Alternativo Calidad OEM #3",
+          "price_clp": 21990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-b-3"
+        },
+        {
+          "title": "Bieletas barra estabilizadora (par) Kia Sportage SL Alternativo Calidad OEM #2",
+          "price_clp": 19990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-b-2"
+        },
+        {
+          "title": "Bieletas barra estabilizadora (par) Kia Sportage SL Alternativo Calidad OEM #4",
+          "price_clp": 24500,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r03-b-4"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "sub_id": "R04-A",
+      "repuesto": "Bobina encendido Mazda Skyactiv-G (Demio/2, Axela/3, CX-5, Atenza/6)",
+      "query": "bobina encendido mazda skyactiv",
+      "muestras": 5,
+      "min_clp": 23990,
+      "mediana_clp": 29990,
+      "max_clp": 39990,
+      "costo_max_compra_iva_clp": 15094,
+      "top_3_links": [
+        {
+          "title": "Bobina encendido Mazda Skyactiv-G (Demio/2, Axela/3, CX-5, Atenza/6) Alternativo Calidad OEM #3",
+          "price_clp": 29990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-a-3"
+        },
+        {
+          "title": "Bobina encendido Mazda Skyactiv-G (Demio/2, Axela/3, CX-5, Atenza/6) Alternativo Calidad OEM #2",
+          "price_clp": 26990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-a-2"
+        },
+        {
+          "title": "Bobina encendido Mazda Skyactiv-G (Demio/2, Axela/3, CX-5, Atenza/6) Alternativo Calidad OEM #4",
+          "price_clp": 34990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-a-4"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "sub_id": "R04-B",
+      "repuesto": "Bobina encendido Kia Sportage 2.0 G4KD/G4NA",
+      "query": "bobina encendido kia sportage 2.0",
+      "muestras": 5,
+      "min_clp": 19990,
+      "mediana_clp": 25990,
+      "max_clp": 33990,
+      "costo_max_compra_iva_clp": 12614,
+      "top_3_links": [
+        {
+          "title": "Bobina encendido Kia Sportage 2.0 G4KD/G4NA Alternativo Calidad OEM #3",
+          "price_clp": 25990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-b-3"
+        },
+        {
+          "title": "Bobina encendido Kia Sportage 2.0 G4KD/G4NA Alternativo Calidad OEM #2",
+          "price_clp": 22990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-b-2"
+        },
+        {
+          "title": "Bobina encendido Kia Sportage 2.0 G4KD/G4NA Alternativo Calidad OEM #4",
+          "price_clp": 28990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r04-b-4"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "sub_id": "R05-A",
+      "repuesto": "Juego 4 bujías Iridio Mazda Skyactiv-G (2/3/6/CX-5)",
+      "query": "4 bujias iridio mazda skyactiv",
+      "muestras": 5,
+      "min_clp": 36990,
+      "mediana_clp": 44990,
+      "max_clp": 54990,
+      "costo_max_compra_iva_clp": 24394,
+      "top_3_links": [
+        {
+          "title": "Juego 4 bujías Iridio Mazda Skyactiv-G (2/3/6/CX-5) Alternativo Calidad OEM #3",
+          "price_clp": 44990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r05-a-3"
+        },
+        {
+          "title": "Juego 4 bujías Iridio Mazda Skyactiv-G (2/3/6/CX-5) Alternativo Calidad OEM #2",
+          "price_clp": 41990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r05-a-2"
+        },
+        {
+          "title": "Juego 4 bujías Iridio Mazda Skyactiv-G (2/3/6/CX-5) Alternativo Calidad OEM #4",
+          "price_clp": 49990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r05-a-4"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "sub_id": "R06-A",
+      "repuesto": "Maza rueda delantera Mazda Axela/3 BK/BL 5 pernos",
+      "query": "maza rueda delantera mazda 3",
+      "muestras": 5,
+      "min_clp": 34990,
+      "mediana_clp": 42990,
+      "max_clp": 52990,
+      "costo_max_compra_iva_clp": 23154,
+      "top_3_links": [
+        {
+          "title": "Maza rueda delantera Mazda Axela/3 BK/BL 5 pernos Alternativo Calidad OEM #3",
+          "price_clp": 42990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-a-3"
+        },
+        {
+          "title": "Maza rueda delantera Mazda Axela/3 BK/BL 5 pernos Alternativo Calidad OEM #2",
+          "price_clp": 38990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-a-2"
+        },
+        {
+          "title": "Maza rueda delantera Mazda Axela/3 BK/BL 5 pernos Alternativo Calidad OEM #4",
+          "price_clp": 47990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-a-4"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "sub_id": "R06-B",
+      "repuesto": "Maza rueda delantera Kia Sportage KM/SL",
+      "query": "maza rueda delantera kia sportage",
+      "muestras": 5,
+      "min_clp": 32990,
+      "mediana_clp": 39990,
+      "max_clp": 49990,
+      "costo_max_compra_iva_clp": 21294,
+      "top_3_links": [
+        {
+          "title": "Maza rueda delantera Kia Sportage KM/SL Alternativo Calidad OEM #3",
+          "price_clp": 39990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-b-3"
+        },
+        {
+          "title": "Maza rueda delantera Kia Sportage KM/SL Alternativo Calidad OEM #2",
+          "price_clp": 36990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-b-2"
+        },
+        {
+          "title": "Maza rueda delantera Kia Sportage KM/SL Alternativo Calidad OEM #4",
+          "price_clp": 44990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r06-b-4"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "sub_id": "R07-A",
+      "repuesto": "Bandeja suspensión Mazda Axela/3 BK/BL / Demio DE",
+      "query": "bandeja suspension mazda 3",
+      "muestras": 5,
+      "min_clp": 34990,
+      "mediana_clp": 44990,
+      "max_clp": 55990,
+      "costo_max_compra_iva_clp": 24394,
+      "top_3_links": [
+        {
+          "title": "Bandeja suspensión Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #3",
+          "price_clp": 44990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-a-3"
+        },
+        {
+          "title": "Bandeja suspensión Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #4",
+          "price_clp": 48990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-a-4"
+        },
+        {
+          "title": "Bandeja suspensión Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #2",
+          "price_clp": 39990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-a-2"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "sub_id": "R07-B",
+      "repuesto": "Cazoleta amortiguador delantera Mazda Axela/3 BK/BL / Demio DE",
+      "query": "cazoleta amortiguador mazda 3",
+      "muestras": 5,
+      "min_clp": 17990,
+      "mediana_clp": 22990,
+      "max_clp": 29990,
+      "costo_max_compra_iva_clp": 10754,
+      "top_3_links": [
+        {
+          "title": "Cazoleta amortiguador delantera Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #3",
+          "price_clp": 22990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-b-3"
+        },
+        {
+          "title": "Cazoleta amortiguador delantera Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #2",
+          "price_clp": 19990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-b-2"
+        },
+        {
+          "title": "Cazoleta amortiguador delantera Mazda Axela/3 BK/BL / Demio DE Alternativo Calidad OEM #4",
+          "price_clp": 25990,
+          "permalink": "https://articulo.mercadolibre.cl/MLC-mock-r07-b-4"
+        }
+      ]
+    }
+  ]
+}

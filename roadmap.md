@@ -2,6 +2,7 @@
 
 ## Fase 1: Levantamiento local (Actual)
 - [x] Definir ficha exacta (años y motores) de los 8 repuestos base en `catalogo.md`.
+- [ ] Extractor manual de precios API ML (R01–R07): obtener token DevCenter y generar resumen real.
 - [ ] Visitar y cotizar en al menos 5 locales de Iquique (ejes Héroes de la Concepción, Sotomayor, Centro) y registrar en `proveedores.md`.
 - [ ] Validar 2-3 proveedores mayoristas en Recinto Amurallado ZOFRI que cuenten con facturación régimen general o mapearlos para Fase 3.
 - [ ] Confirmar flujo de facturación afecta a IVA y despacho Mercado Envíos desde Iquique.

@@ -1,7 +1,7 @@
 # Handoff
 - **Última sesión:** 2026-12-29
-- **Completado:** Creado `compatibilidad.md` (generaciones 2005–2018, 5 trampas JDM/técnicas, semáforo USD $500) y actualizado `catalogo.md` (`R01–R07` listos para cotizar con años/motores y validación clave; `R08` en segunda ola).
-- **Decisiones vigentes:** Priorizar piezas puente bencineras Mazda Skyactiv/MZR y Kia Sportage (bencina + CRDi) con cero riesgo RHD; exigir factura afecta a IVA (19%).
-- **Siguiente paso inmediato (1 sola prioridad):** Preparar la hoja/guion de cotización en terreno y calcular la plantilla de precios Mercado Libre (comisión + IVA + envío gratis >$19.990).
-- **Pendientes críticos / riesgos:** Revisar en cuenta de Mercado Libre si Mercado Envíos opera normal desde Iquique y validar locales con factura unitaria.
-- **Archivos modificados:** compatibilidad.md, catalogo.md, roadmap.md, currentstate.md, handoff.md.
+- **Completado:** Implementado extractor manual `tools/ml-api/` (`auth.py` OAuth Chile, `fetch_prices.py` con límite 40 y auto-refresh 401, `queries.json`, `.env.example`, `README.md`), `.gitignore` y validado modo `--mock`.
+- **Decisiones vigentes:** Usar Redirect URI `https://github.com/JMedina255/catalogo-autopartes-cl`, filtro `condition=new` + exclusión de ruido y fórmula `pricing.md` (`Costo Máx. c/IVA`).
+- **Siguiente paso inmediato (1 sola prioridad):** Esperar aprobación de `monitor-repuestos-local` en DevCenter, cargar `ML_CLIENT_SECRET` en `.env`, correr `auth.py` (`--url` / `--exchange`) y generar el primer `reports/resumen_precios.md` real.
+- **Pendientes críticos / riesgos:** Validar puntos de despacho Mercado Envíos desde Iquique y confirmar factura afecta por unidad en locales de la ruta.
+- **Archivos modificados:** .gitignore, tools/ml-api/*, roadmap.md, currentstate.md, handoff.md.
